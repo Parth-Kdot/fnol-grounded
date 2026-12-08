@@ -1,0 +1,76 @@
+{
+  "extractor": "rules",
+  "call_started": "2026-11-17T08:41",
+  "claim": {
+    "injuries": {
+      "value": "no",
+      "quote": "everyone's okay",
+      "span": [156, 171]
+    },
+    "callback_number": {
+      "value": "317-555-0142",
+      "quote": "317-555-0142",
+      "span": [1066, 1078]
+    },
+    "policyholder_name": {
+      "value": "Dana Whitfield",
+      "quote": "Dana Whitfield",
+      "span": [323, 337]
+    },
+    "policy_number": {
+      "value": "PA-7731-0482",
+      "quote": "PA-7731-0482",
+      "span": [400, 412]
+    },
+    "loss_type": {
+      "value": "auto_collision",
+      "quote": "rear-ended",
+      "span": [559, 569]
+    },
+    "loss_date": {
+      "value": "2026-11-17",
+      "quote": "this morning",
+      "span": [211, 223]
+    },
+    "loss_location": {
+      "value": "Calloway Avenue and 9th Street",
+      "quote": "Calloway Avenue and 9th Street",
+      "span": [490, 520]
+    },
+    "description": {
+      "value": "I was stopped at the light on Calloway Avenue and 9th Street around 7:45 this morning and a pickup rear-ended me. He said he looked down for a second and didn't see the light change.",
+      "quote": "I was stopped at the light on Calloway Avenue and 9th Street around 7:45 this morning and a pickup rear-ended me. He said he looked down for a second and didn't see the light change.",
+      "span": [460, 642]
+    },
+    "loss_time": {
+      "value": "07:45",
+      "quote": "around 7:45 this morning",
+      "span": [521, 545]
+    },
+    "involved_property": [
+      {
+        "value": "2019 Honda Civic",
+        "quote": "2019 Honda Civic",
+        "span": [841, 857]
+      }
+    ],
+    "other_party_name": {
+      "value": "Ray Okafor",
+      "quote": "his name was Ray Okafor",
+      "span": [708, 731]
+    },
+    "other_party_insurer": {
+      "value": "Lakeshore Mutual",
+      "quote": "he's insured with Lakeshore Mutual",
+      "span": [733, 767]
+    },
+    "police_report_number": {
+      "value": "26-04417",
+      "quote": "report number, 26-04417",
+      "span": [983, 1006]
+    }
+  },
+  "conflicts": [],
+  "follow_up_questions": [],
+  "dropped": []
+}

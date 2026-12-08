@@ -1,0 +1,18 @@
+Call started: 2026-11-12 13:30
+Channel: voice
+
+Agent: Harborline claims, this is Sam. What happened?
+Caller: Someone broke into my car last night and stole my laptop and a gym bag.
+Agent: I'm sorry. Was anyone hurt?
+Caller: No, I wasn't there. It was parked outside my apartment.
+Agent: Can I get your name and policy number?
+Caller: Marcus Tillery. I don't have the policy number on me, sorry, it's in an email somewhere.
+Agent: That's fine, we can look it up. What's the vehicle?
+Caller: A 2021 Toyota RAV4, gray. They smashed the rear passenger window.
+Agent: Where exactly was it parked?
+Caller: In the lot behind 880 Weller Street, in Lafayette.
+Agent: Did you file a police report?
+Caller: I called it in, they said an officer would email me the case number.
+Agent: Okay. Best callback number?
+Caller: 765-555-0123.
+Agent: Thanks Marcus. Once you have the case number, reply to the claim email and we'll attach it.

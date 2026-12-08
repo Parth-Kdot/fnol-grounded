@@ -1,0 +1,107 @@
+{
+  "extractor": "rules",
+  "call_started": "2026-11-05T16:20",
+  "claim": {
+    "injuries": {
+      "value": "no",
+      "quote": "I'm fine",
+      "span": [273, 281]
+    },
+    "callback_number": null,
+    "policyholder_name": {
+      "value": "Theo Lindqvist",
+      "quote": "Theo Lindqvist",
+      "span": [370, 384]
+    },
+    "policy_number": {
+      "value": "PA 5590 3318",
+      "quote": "PA 5590 3318",
+      "span": [475, 487]
+    },
+    "loss_type": {
+      "value": "auto_collision",
+      "quote": "got hit",
+      "span": [130, 137]
+    },
+    "loss_date": null,
+    "loss_location": {
+      "value": "Sagamore Parkway",
+      "quote": "on Sagamore Parkway",
+      "span": [578, 597]
+    },
+    "description": {
+      "value": "Yeah hi, um, so I got hit, somebody hit my car, it was, uh, Tuesday. Tuesday evening.",
+      "quote": "Yeah hi, um, so I got hit, somebody hit my car, it was, uh, Tuesday. Tuesday evening.",
+      "span": [112, 197]
+    },
+    "loss_time": null,
+    "involved_property": [
+      {
+        "value": "2017 Subaru Outback",
+        "quote": "2017 Subaru Outback",
+        "span": [926, 945]
+      }
+    ],
+    "other_party_name": {
+      "value": "Gil Navarro",
+      "quote": "His name was Gil Navarro",
+      "span": [790, 814]
+    },
+    "other_party_insurer": {
+      "value": "Northgate Insurance",
+      "quote": "he's with Northgate Insurance",
+      "span": [824, 853]
+    },
+    "police_report_number": null
+  },
+  "conflicts": [
+    {
+      "field": "loss_date",
+      "candidates": [
+        {
+          "value": "2026-11-03",
+          "quote": "Tuesday",
+          "span": [172, 179]
+        },
+        {
+          "value": "2026-11-02",
+          "quote": "the 2nd",
+          "span": [705, 712]
+        }
+      ]
+    },
+    {
+      "field": "callback_number",
+      "candidates": [
+        {
+          "value": "317-555-0168",
+          "quote": "317-555-0168",
+          "span": [1107, 1119]
+        },
+        {
+          "value": "317-555-0175",
+          "quote": "317-555-0175",
+          "span": [1152, 1164]
+        }
+      ]
+    }
+  ],
+  "follow_up_questions": [
+    {
+      "field": "callback_number",
+      "reason": "conflict",
+      "question": "I want to make sure I have this right. You said \"317-555-0168\" and also \"317-555-0175\". Which is correct?"
+    },
+    {
+      "field": "loss_date",
+      "reason": "conflict",
+      "question": "I want to make sure I have this right. You said \"Tuesday\" and also \"the 2nd\". Which is correct?"
+    },
+    {
+      "field": "loss_time",
+      "reason": "missing",
+      "question": "About what time did it happen?"
+    }
+  ],
+  "dropped": []
+}

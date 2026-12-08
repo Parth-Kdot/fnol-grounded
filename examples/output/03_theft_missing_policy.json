@@ -1,0 +1,82 @@
+{
+  "extractor": "rules",
+  "call_started": "2026-11-12T13:30",
+  "claim": {
+    "injuries": {
+      "value": "no",
+      "quote": "No, I wasn't there",
+      "span": [224, 242]
+    },
+    "callback_number": {
+      "value": "765-555-0123",
+      "quote": "765-555-0123",
+      "span": [808, 820]
+    },
+    "policyholder_name": {
+      "value": "Marcus Tillery",
+      "quote": "Marcus Tillery",
+      "span": [334, 348]
+    },
+    "policy_number": null,
+    "loss_type": {
+      "value": "theft",
+      "quote": "broke into",
+      "span": [117, 127]
+    },
+    "loss_date": {
+      "value": "2026-11-11",
+      "quote": "last night",
+      "span": [135, 145]
+    },
+    "loss_location": {
+      "value": "880 Weller Street, in Lafayette",
+      "quote": "880 Weller Street, in Lafayette",
+      "span": [618, 649]
+    },
+    "description": {
+      "value": "Someone broke into my car last night and stole my laptop and a gym bag.",
+      "quote": "Someone broke into my car last night and stole my laptop and a gym bag.",
+      "span": [109, 180]
+    },
+    "loss_time": null,
+    "involved_property": [
+      {
+        "value": "laptop",
+        "quote": "laptop",
+        "span": [159, 165]
+      },
+      {
+        "value": "gym bag",
+        "quote": "gym bag",
+        "span": [172, 179]
+      },
+      {
+        "value": "2021 Toyota RAV4",
+        "quote": "2021 Toyota RAV4",
+        "span": [492, 508]
+      }
+    ],
+    "other_party_name": null,
+    "other_party_insurer": null,
+    "police_report_number": null
+  },
+  "conflicts": [],
+  "follow_up_questions": [
+    {
+      "field": "policy_number",
+      "reason": "missing",
+      "question": "Do you have your policy number handy? It's on your ID card or declarations page."
+    },
+    {
+      "field": "loss_time",
+      "reason": "missing",
+      "question": "About what time did it happen?"
+    },
+    {
+      "field": "police_report_number",
+      "reason": "missing",
+      "question": "Was a police report filed? If so, do you have the report number?"
+    }
+  ],
+  "dropped": []
+}

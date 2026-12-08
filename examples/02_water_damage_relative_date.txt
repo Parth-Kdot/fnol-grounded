@@ -1,0 +1,16 @@
+Chat started: 2026-11-09 10:05
+Channel: web chat
+
+Agent: Hi, you've reached Harborline claims chat. How can I help?
+Customer: hi, I need to file a claim. we came home yesterday around 6 and the basement was flooded. looks like the water heater burst
+Agent: I'm sorry, that's a rough thing to come home to. Is anyone hurt, and is the water shut off?
+Customer: no one's hurt. my husband shut the main valve
+Agent: Good. What's the name on the policy and the policy number?
+Customer: Lucia Ferreira-Brandt, policy HO-2208-5513
+Agent: And the address of the property?
+Customer: 1420 Birch Lane, Carmel
+Agent: What got damaged, as far as you can tell?
+Customer: carpet and drywall down there, the water heater itself, and some boxes we had on the floor. about 3 inches of water at the worst spot
+Agent: Best number to reach you?
+Customer: 463-555-0187
+Agent: Thanks Lucia. I'll get a water mitigation vendor scheduled and an adjuster will follow up.
