@@ -74,8 +74,8 @@ The caller opens with "Tuesday" and later says "the 2nd". On a call made Thursda
       "span": [475, 487]
     },
     "other_party_insurer": {
-      "value": "Northgate Insurance",
-      "quote": "he's with Northgate Insurance",
+      "value": "Northdemo Insurance",
+      "quote": "he's with Northdemo Insurance",
       "span": [824, 853]
     }
   },

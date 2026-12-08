@@ -1,7 +1,7 @@
 Call started: 2026-11-17 08:41
 Channel: voice
 
-Agent: Thanks for calling Harborline Insurance claims, this is Jordan. First, is everyone safe?
+Agent: Thanks for calling Testharbor Insurance claims, this is Jordan. First, is everyone safe?
 Caller: Yes, everyone's okay. Nobody was hurt. I was in an accident this morning and I need to report it.
 Agent: I'm glad you're okay. Can I get your full name?
 Caller: My name is Dana Whitfield.
@@ -10,7 +10,7 @@ Caller: It's PA-7731-0482.
 Agent: Got it. Tell me what happened.
 Caller: I was stopped at the light on Calloway Avenue and 9th Street around 7:45 this morning and a pickup rear-ended me. He said he looked down for a second and didn't see the light change.
 Agent: Did you get the other driver's information?
-Caller: Yeah, his name was Ray Okafor, he's insured with Lakeshore Mutual. He gave me a photo of his card.
+Caller: Yeah, his name was Ray Okafor, he's insured with Demoshore Mutual. He gave me a photo of his card.
 Agent: What were you driving?
 Caller: A 2019 Honda Civic. The rear bumper is pushed in and the trunk won't close.
 Agent: Did police come out?
