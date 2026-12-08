@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fnol-grounded"
+version = "0.1.0"
+description = "Extract a first notice of loss claim from a transcript, with every field traced to a quote."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Parth Kaushik" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+fnol-grounded = "fnol_grounded.cli:main"
+
+[tool.setuptools]
+packages = ["fnol_grounded"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
