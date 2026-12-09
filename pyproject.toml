@@ -12,6 +12,10 @@ authors = [{ name = "Parth Kaushik" }]
 requires-python = ">=3.10"
 dependencies = []
 
+[project.urls]
+Homepage = "https://github.com/Parth-Kdot/fnol-grounded"
+Issues = "https://github.com/Parth-Kdot/fnol-grounded/issues"
+
 [project.scripts]
 fnol-grounded = "fnol_grounded.cli:main"
 
